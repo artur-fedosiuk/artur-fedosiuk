@@ -1,7 +1,7 @@
 # Hi, I'm Artur 👋
 
 🌍 Based in Valle d'Aosta, Italy | Ukrainian 🇺🇦
-🎯 Building toward **Cloud Security Engineer / Cloud Solutions**
+🎯 Building toward **Cloud Solutions**
 
 ---
 
@@ -27,4 +27,4 @@ Wireshark · SIEM · GDPR/NIS2 · NIST CSF · TLS/SSL · OTP/MFA · Subnetting/C
 OAuth 2.0 · JWT · Row Level Security · PostgreSQL · Supabase · GCP · AWS/Azure Fundamentals · Vercel
 
 **Development**
-TypeScript · Next.js · React · SQL · Git/GitLab · Cypress · Agile/Scrum
+TypeScript · Next.js · React · SQL · Git/GitLab · Agile/Scrum
