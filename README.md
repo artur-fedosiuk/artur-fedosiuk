@@ -1,6 +1,6 @@
 # Hi, I'm Artur 👋
 
-🌍 Based in Valle d'Aosta, Italy | Ukrainian 🇺🇦
+🌍 Based in Italy
 🎯 Building toward **Cloud Solutions**
 
 ---
